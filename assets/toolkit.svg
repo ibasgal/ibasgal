@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-labelledby="title desc">
+  <title id="title">Toolkit</title>
+  <desc id="desc">Frontend, backend, data, design and delivery tools used by Igor Basgal.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08080B"/>
+      <stop offset="1" stop-color="#0C0911"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity=".025"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="260" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="260" fill="url(#bg)"/>
+    <rect width="1280" height="260" fill="url(#grid)"/>
+    <rect x="36" y="34" width="1208" height="192" rx="18" fill="#FFFFFF" fill-opacity=".018" stroke="#FFFFFF" stroke-opacity=".07"/>
+
+    <text x="64" y="70" fill="#A78BFA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="2.2">TOOLKIT / 2026</text>
+
+    <g font-family="Inter, Segoe UI, Arial, sans-serif">
+      <g transform="translate(64 103)">
+        <text fill="#71717A" font-size="11" font-weight="700" letter-spacing="1.4">INTERFACE</text>
+        <text y="31" fill="#F4F4F5" font-size="17" font-weight="700">React</text>
+        <text x="74" y="31" fill="#F4F4F5" font-size="17" font-weight="700">Next.js</text>
+        <text x="160" y="31" fill="#F4F4F5" font-size="17" font-weight="700">React Native</text>
+        <text x="286" y="31" fill="#F4F4F5" font-size="17" font-weight="700">TypeScript</text>
+      </g>
+
+      <g transform="translate(64 178)">
+        <text fill="#71717A" font-size="11" font-weight="700" letter-spacing="1.4">SYSTEMS &amp; DATA</text>
+        <text y="31" fill="#F4F4F5" font-size="17" font-weight="700">Node.js</text>
+        <text x="88" y="31" fill="#F4F4F5" font-size="17" font-weight="700">Supabase</text>
+        <text x="190" y="31" fill="#F4F4F5" font-size="17" font-weight="700">PostgreSQL</text>
+      </g>
+
+      <line x1="636" y1="90" x2="636" y2="210" stroke="#FFFFFF" stroke-opacity=".07"/>
+
+      <g transform="translate(690 103)">
+        <text fill="#71717A" font-size="11" font-weight="700" letter-spacing="1.4">DESIGN &amp; DELIVERY</text>
+        <text y="31" fill="#F4F4F5" font-size="17" font-weight="700">Figma</text>
+        <text x="72" y="31" fill="#F4F4F5" font-size="17" font-weight="700">Vercel</text>
+        <text x="148" y="31" fill="#F4F4F5" font-size="17" font-weight="700">GitHub</text>
+        <text x="228" y="31" fill="#F4F4F5" font-size="17" font-weight="700">VS Code</text>
+      </g>
+
+      <g transform="translate(690 178)">
+        <text fill="#71717A" font-size="11" font-weight="700" letter-spacing="1.4">WORKFLOW</text>
+        <text y="31" fill="#F4F4F5" font-size="17" font-weight="700">Git</text>
+        <text x="46" y="31" fill="#F4F4F5" font-size="17" font-weight="700">AI-assisted development</text>
+        <text x="260" y="31" fill="#F4F4F5" font-size="17" font-weight="700">Product thinking</text>
+      </g>
+    </g>
+
+    <rect x="36" y="34" width="4" height="192" rx="2" fill="url(#accent)"/>
+  </g>
+</svg>

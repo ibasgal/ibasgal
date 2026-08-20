@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="70" viewBox="0 0 1280 70" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#7C3AED" stop-opacity=".28"/>
+      <stop offset=".5" stop-color="#A78BFA" stop-opacity=".58"/>
+      <stop offset=".78" stop-color="#7C3AED" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="42" y1="35" x2="1238" y2="35" stroke="url(#line)"/>
+  <circle cx="620" cy="35" r="2.5" fill="#7C3AED"/>
+  <circle cx="640" cy="35" r="4" fill="#A78BFA"/>
+  <circle cx="660" cy="35" r="2.5" fill="#7C3AED"/>
+</svg>
