@@ -1,84 +1,76 @@
-<img width="100%" src="./assets/profile-header.svg" alt="Igor Basgal — Developer, Builder and Founder" />
+<img width="100%" src="./assets/profile-header.svg" alt="Igor Basgal — Founder and Developer at Basvyon" />
 
 <p align="center">
-  <strong>I design, build and ship digital products.</strong><br/>
-  <sub>From interface to infrastructure — built to be used, not just demoed.</sub>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=680&lines=Building+digital+products+that+work.;Strategy%2C+design+and+engineering.;Turning+ideas+into+real+products." alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://basvyon.com.br"><strong>Basvyon</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/basvyon/">@basvyon</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ibasgal">github.com/ibasgal</a>
+  <a href="https://basvyon.com.br">
+    <img src="https://img.shields.io/badge/Basvyon-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Basvyon website" />
+  </a>
+  <a href="https://www.instagram.com/basvyon/">
+    <img src="https://img.shields.io/badge/@basvyon-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Basvyon on Instagram" />
+  </a>
 </p>
 
-<br/>
+## About me
 
-## `01 / PROFILE`
+- Founder and developer at **[Basvyon](https://basvyon.com.br)**, a digital studio focused on high-performance digital products.
+- Building **landing pages, institutional websites and custom web systems**.
+- Currently working with **AI-assisted briefings, client portals and business automation**.
+- Some projects are private while they are being developed or validated.
+- Ask me about **Next.js, React, TypeScript, Node.js and Supabase**.
 
-I'm **Igor Basgal**, a developer focused on turning ideas into clear, functional digital products.
+## Tech stack
 
-Founder of **[Basvyon](https://basvyon.com.br)**, where I work across product thinking, interface design, engineering and delivery. I care about systems that are simple to understand, hard to break and useful in the real world.
+<h3 align="center">Frontend & Mobile</h3>
 
-> **I don't collect technologies. I use them to ship products.**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend technologies" />
+</p>
 
-<img width="100%" src="./assets/profile-divider.svg" alt="Section divider" />
+<h3 align="center">Backend & Data</h3>
 
-## `02 / BUILDING`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql" alt="Backend and database technologies" />
+</p>
 
-| Product | What it does | Status |
-| :-- | :-- | :--: |
-| **Basvyon** | Strategy, design and engineering for digital products | `ACTIVE` |
-| **Intelligent Briefing** | Project discovery, qualification and structured handoff | `BUILDING` |
-| **Client Portal** | Project progress, communication and client visibility | `BUILDING` |
+<h3 align="center">Tools & Deploy</h3>
 
-I usually work on products end-to-end: **problem → interface → application → data → deployment → iteration**.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" alt="Development tools" />
+</p>
 
-<img width="100%" src="./assets/profile-divider.svg" alt="Section divider" />
-
-## `03 / TOOLKIT`
-
-<img width="100%" src="./assets/toolkit.svg" alt="Igor Basgal development toolkit" />
-
-**Core:** TypeScript · JavaScript · React · Next.js · React Native · Node.js · Supabase · PostgreSQL
-
-**Workflow:** Git · GitHub · VS Code · Figma · Vercel · AI-assisted development
-
-<img width="100%" src="./assets/profile-divider.svg" alt="Section divider" />
-
-## `04 / HOW I BUILD`
-
-```text
-01  Understand the real problem
-02  Reduce noise and define the smallest useful product
-03  Design the experience before overengineering the stack
-04  Build with clear boundaries, predictable data and maintainable code
-05  Ship, observe, improve
-```
-
-AI is part of my workflow as **leverage**, not a substitute for understanding the system I'm building.
-
-<img width="100%" src="./assets/profile-divider.svg" alt="Section divider" />
-
-## `05 / NOW`
-
-- Building and evolving **Basvyon**.
-- Improving product architecture, automation and client experience.
-- Going deeper on **full-stack product development** instead of chasing random technologies.
-- Keeping private work private until it is ready to be useful or public.
+## What I’m building
 
 <div align="center">
-  <img width="100%" src="./assets/current-status.svg" alt="Current focus: building digital products" />
+
+| Project | Focus | Status |
+| :--- | :--- | :---: |
+| **Basvyon** | Strategy, design and engineering for digital products | Active |
+| **AI Briefing** | Lead qualification and intelligent project discovery | In development |
+| **Client Portal** | Transparent project progress and client communication | In development |
+
 </div>
 
-## `06 / CONNECT`
+## Current focus
 
 <p align="center">
-  <strong>Have something worth building?</strong><br/>
-  <sub>Strategy, design and engineering — without the theater.</sub>
-  <br/><br/>
-  <a href="https://basvyon.com.br"><strong>Start with Basvyon →</strong></a>
+  <img src="https://img.shields.io/badge/BUILDING-BASVYON-7C3AED?style=for-the-badge&labelColor=111111" alt="Building Basvyon" />
+  <img src="https://img.shields.io/badge/FOCUS-DIGITAL%20PRODUCTS-7C3AED?style=for-the-badge&labelColor=111111" alt="Focused on digital products" />
+  <img src="https://img.shields.io/badge/STACK-NEXT.JS%20%2B%20TYPESCRIPT-7C3AED?style=for-the-badge&labelColor=111111" alt="Next.js and TypeScript" />
 </p>
 
-<img width="100%" src="./assets/profile-footer.svg" alt="ibasgal — build useful things" />
+> GitHub already displays the native contribution calendar below this README. I keep the profile itself focused on work, products and real capabilities.
+
+## Let’s build something useful
+
+<p align="center">
+  I turn ideas into digital products with strategy, clarity and solid engineering.
+  <br />
+  <a href="https://basvyon.com.br"><strong>Start a project with Basvyon →</strong></a>
+</p>
+
+<img width="100%" src="./assets/profile-footer.svg" alt="Strategy, design and engineering" />
