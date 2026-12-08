@@ -1,76 +1,46 @@
-<img width="100%" src="./assets/profile-header.svg" alt="Igor Basgal — Founder and Developer at Basvyon" />
+<img width="100%" src="./assets/profile-header.svg" alt="Igor Basgal — tecnologia, produtos digitais e inteligência artificial" />
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=680&lines=Building+digital+products+that+work.;Strategy%2C+design+and+engineering.;Turning+ideas+into+real+products." alt="Typing SVG" />
-  </a>
+  <a href="https://basvyon.com.br"><img src="https://img.shields.io/badge/Basvyon-7C3AED?style=for-the-badge&logoColor=white" alt="Site da Basvyon" /></a>
+  <a href="https://www.instagram.com/basvyon/"><img src="https://img.shields.io/badge/Instagram-171025?style=for-the-badge&logo=instagram&logoColor=C4B5FD" alt="Instagram da Basvyon" /></a>
 </p>
+
+## Sobre mim
+
+Sou Igor Basgal Zeferino, estudante do ensino médio técnico em Informática para Internet pelo Senac, em Criciúma (SC), e fundador da **Basvyon**.
+
+Tenho experiência prática em projetos próprios de tecnologia, com foco em entender problemas, estruturar soluções e desenvolver produtos digitais com auxílio de inteligência artificial.
+
+Busco minha primeira oportunidade profissional no setor de tecnologia, onde possa contribuir com essa experiência e aprofundar minhas competências técnicas.
+
+## Áreas de atuação e interesse
+
+| Área | Foco |
+| :--- | :--- |
+| **Produto digital** | Pesquisa, identificação de necessidades e definição de funcionalidades |
+| **Planejamento de sistemas** | Estruturação de projetos, fluxos e organização de requisitos |
+| **Inteligência artificial** | Desenvolvimento assistido por IA e orquestração de agentes |
+| **Automação** | Identificação de oportunidades para simplificar processos |
+
+## Projetos
+
+| Projeto | Proposta |
+| :--- | :--- |
+| **[Basvyon](https://basvyon.com.br)** | Iniciativa de soluções digitais para empresas, incluindo sites e sistemas sob medida. |
+| **Vyon** | Projeto de software para representantes comerciais, com foco em prospecção e organização de roteiros. |
+| **SOMA** | Projeto acadêmico de aplicativo voltado a campanhas solidárias. |
+| **OpenBot** | Iniciativa de organização e coordenação de fluxos de trabalho com agentes de IA. |
+
+Parte dos projetos está em repositórios privados ou em desenvolvimento.
+
+## Formação e aprendizado
+
+Minha formação inclui fundamentos de HTML, CSS, JavaScript e bancos de dados. Nos projetos próprios, também tive contato com desenvolvimento web e mobile, integrações, Supabase e GitHub, utilizando ferramentas de IA como apoio à implementação.
+
+Atualmente, quero fortalecer minha autonomia em programação, versionamento, testes e resolução de problemas técnicos.
+
+---
 
 <p align="center">
-  <a href="https://basvyon.com.br">
-    <img src="https://img.shields.io/badge/Basvyon-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Basvyon website" />
-  </a>
-  <a href="https://www.instagram.com/basvyon/">
-    <img src="https://img.shields.io/badge/@basvyon-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Basvyon on Instagram" />
-  </a>
+  <strong>Interesse em tecnologia. Curiosidade para entender problemas. Disposição para aprender.</strong>
 </p>
-
-## About me
-
-- Founder and developer at **[Basvyon](https://basvyon.com.br)**, a digital studio focused on high-performance digital products.
-- Building **landing pages, institutional websites and custom web systems**.
-- Currently working with **AI-assisted briefings, client portals and business automation**.
-- Some projects are private while they are being developed or validated.
-- Ask me about **Next.js, React, TypeScript, Node.js and Supabase**.
-
-## Tech stack
-
-<h3 align="center">Frontend & Mobile</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend technologies" />
-</p>
-
-<h3 align="center">Backend & Data</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql" alt="Backend and database technologies" />
-</p>
-
-<h3 align="center">Tools & Deploy</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel" alt="Development tools" />
-</p>
-
-## What I’m building
-
-<div align="center">
-
-| Project | Focus | Status |
-| :--- | :--- | :---: |
-| **Basvyon** | Strategy, design and engineering for digital products | Active |
-| **AI Briefing** | Lead qualification and intelligent project discovery | In development |
-| **Client Portal** | Transparent project progress and client communication | In development |
-
-</div>
-
-## Current focus
-
-<p align="center">
-  <img src="https://img.shields.io/badge/BUILDING-BASVYON-7C3AED?style=for-the-badge&labelColor=111111" alt="Building Basvyon" />
-  <img src="https://img.shields.io/badge/FOCUS-DIGITAL%20PRODUCTS-7C3AED?style=for-the-badge&labelColor=111111" alt="Focused on digital products" />
-  <img src="https://img.shields.io/badge/STACK-NEXT.JS%20%2B%20TYPESCRIPT-7C3AED?style=for-the-badge&labelColor=111111" alt="Next.js and TypeScript" />
-</p>
-
-> GitHub already displays the native contribution calendar below this README. I keep the profile itself focused on work, products and real capabilities.
-
-## Let’s build something useful
-
-<p align="center">
-  I turn ideas into digital products with strategy, clarity and solid engineering.
-  <br />
-  <a href="https://basvyon.com.br"><strong>Start a project with Basvyon →</strong></a>
-</p>
-
-<img width="100%" src="./assets/profile-footer.svg" alt="Strategy, design and engineering" />
