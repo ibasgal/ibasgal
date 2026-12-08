@@ -7,7 +7,7 @@
 
 ## Sobre mim
 
-Sou Igor Basgal Zeferino, estudante do ensino médio técnico em Informática para Internet pelo Senac, em Criciúma (SC), e fundador da **Basvyon**.
+Sou Igor Basgal Zeferino, fundador da **Basvyon**. Concluí o ensino médio em 2026 no Senac, em Criciúma (SC), onde cursei Informática para Internet.
 
 Tenho experiência prática em projetos próprios de tecnologia, com foco em entender problemas, estruturar soluções e desenvolver produtos digitais com auxílio de inteligência artificial.
 
